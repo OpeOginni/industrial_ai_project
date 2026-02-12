@@ -104,6 +104,8 @@ This happens because the camera hardware does not fully reset between captures.
 
 Modify the camera initialization function.
 
+https://github.com/OpeOginni/industrial_ai_project/blob/main/firmware/firmware-espressif-esp32/edge-impulse/ingestion-sdk-platform/sensors/ei_camera.cpp#L156
+
 ### Original
 
 ```c
@@ -140,6 +142,8 @@ This small delay (50 ms) allows the SCCB/I²C camera bus to settle before reinit
 ---
 
 ## 4.2 Optional Improvement – Delay in `deinit()`
+
+https://github.com/OpeOginni/industrial_ai_project/blob/main/firmware/firmware-espressif-esp32/edge-impulse/ingestion-sdk-platform/sensors/ei_camera.cpp#L196
 
 ### Original
 
